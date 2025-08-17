@@ -1,0 +1,28 @@
+### Property Listing: 123 Sunnyvale Ave ###
+- Type: Apartment
+- Rent: $2,500/month
+- Bedrooms: 2
+- Bathrooms: 2
+- Features: Modern kitchen, large balcony, in-unit laundry, access to a community pool and gym.
+- Status: Available
+
+### Property Listing: 456 Ocean View Rd ###
+- Type: House
+- Rent: $4,000/month
+- Bedrooms: 3
+- Bathrooms: 2.5
+- Features: Spacious backyard, two-car garage, fireplace, walking distance to the beach.
+- Status: Available
+
+### Property Listing: 789 Downtown Loft ###
+- Type: Loft
+- Rent: $3,200/month
+- Bedrooms: 1
+- Bathrooms: 1
+- Features: Open floor plan, high ceilings, exposed brick, located in the heart of the city's entertainment district.
+- Status: Rented
+
+### General Information ###
+- Application Fee: $50 per applicant.
+- Pet Policy: We are pet-friendly! A $500 pet deposit is required. Breed restrictions apply for dogs.
+- Contact: To schedule a viewing, please call us at 555-123-4567 or email leasing@example.com.

@@ -1,0 +1,23 @@
+# Core Libraries
+sounddevice
+pyaudio
+websockets
+python-dotenv
+numpy
+
+# AI Services & Frameworks
+groq
+openai
+elevenlabs
+langchain
+langchain-groq
+langchain-openai
+langchain-community
+
+# RAG (Vector Store & Embeddings)
+lancedb
+sentence-transformers
+faiss-cpu # Recommended by LanceDB for performance
+
+# Utilities
+loguru # For better logging
